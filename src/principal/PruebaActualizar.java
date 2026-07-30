@@ -7,7 +7,7 @@ public class PruebaActualizar {
 
     public static void main(String[] args) {
 
-        int idProducto = 2;
+        int idProducto = 4;
 
         Producto producto = new Producto(
                 idProducto,

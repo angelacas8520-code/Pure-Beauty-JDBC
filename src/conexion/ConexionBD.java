@@ -12,7 +12,7 @@ public class ConexionBD {
     private static final String USER = "root";
 
     private static final String PASSWORD =
-            "angela2030";
+            System.getenv("MYSQL_PASSWORD");
 
     private ConexionBD() {
         // Evita crear objetos de esta clase.
