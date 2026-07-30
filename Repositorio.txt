@@ -1,0 +1,4 @@
+Repositorio del proyecto Pure Beauty - EV01
+
+Enlace del repositorio:
+https://github.com/angelacas8520-code/Pure-Beauty-JDBC
